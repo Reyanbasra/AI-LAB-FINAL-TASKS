@@ -1,0 +1,16 @@
+PM25,PM10,NO2,CO,AQI_Category
+35,80,40,0.5,Moderate
+55,120,60,0.8,Unhealthy
+20,50,25,0.3,Good
+70,150,80,1.0,Very Unhealthy
+40,90,50,0.6,Moderate
+25,60,30,0.4,Good
+90,200,100,1.2,Hazardous
+60,130,70,0.9,Unhealthy
+30,70,35,0.5,Good
+80,170,90,1.1,Very Unhealthy
+45,100,55,0.7,Moderate
+22,55,28,0.3,Good
+65,140,75,0.95,Unhealthy
+85,180,95,1.15,Hazardous
+50,110,60,0.8,Moderate
